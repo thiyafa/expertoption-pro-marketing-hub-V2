@@ -1,0 +1,25 @@
+
+{
+  "name": "Expert Elite Trading",
+  "short_name": "Expert Elite",
+  "description": "Premium Trading Simulation Experience",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0e11",
+  "theme_color": "#0b0e11",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3024/3024584.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3024/3024584.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
